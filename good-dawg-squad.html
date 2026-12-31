@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Good Dawg Squad</title>
+<meta name="claude:search" content="A one-page website for a dog hiking, training and weekend adventure business. Visitors compare the services, see the services, send a sign-up request and find contact details. Earthy bark, moss and ochre colors with rolling hills and paper texture.">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ded3ba;--ink:#38291b;--card:#ebe3cf;--blaze:#c98f2e;--far:#8d8a5c;--near:#545a32;--deep:#3b2a1c;--on:#f0e8d5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#231b12;--ink:#e9dfc8;--card:#342a1d;--far:#4a4a2e;--near:#383d22;--deep:#16100a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#231b12;--ink:#e9dfc8;--card:#342a1d;--far:#4a4a2e;--near:#383d22;--deep:#16100a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.2rem/1.65 Alegreya,Georgia,serif}
+h1,h2,h3,nav,.btn{font-family:"Young Serif",Georgia,serif}
+.wrap{width:min(1000px,100% - 2.5rem);margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding:1.2rem 0;font-weight:500}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blaze);outline-offset:3px}
+nav div{display:flex;gap:1.2rem}
+h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.95;letter-spacing:-.03em;margin:3rem 0 1.2rem;max-width:9em}
+.lead{max-width:32em}
+.btn{display:inline-block;background:var(--blaze);color:#1c0d03;padding:.8rem 1.4rem;border-radius:6px;font-weight:800;text-decoration:none}
+.ridges{height:200px;position:relative;margin-top:2rem}
+.ridges i{position:absolute;inset:0;background:var(--far);clip-path:polygon(0 65%,14% 30%,27% 55%,46% 5%,63% 52%,78% 25%,100% 60%,100% 100%,0 100%)}
+.ridges i+i{background:var(--near);clip-path:polygon(0 75%,22% 55%,38% 80%,58% 48%,80% 78%,100% 58%,100% 100%,0 100%)}
+.band{background:var(--near);color:var(--on);padding:3.5rem 0}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.1;margin:0 0 1.5rem}
+.services{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.services article{border-left:12px solid var(--blaze);padding-left:1.1rem}
+h3{font-size:1.5rem;margin:0 0 .4rem}
+section.plain{padding:3.5rem 0}
+ol{list-style:none;padding:0;display:grid;gap:1rem;counter-reset:s}
+ol li{counter-increment:s;background:var(--card);padding:1.2rem 1.4rem;border-radius:8px}
+ol li::before{content:counter(s) ". ";font-weight:700}
+footer{background:var(--deep);color:var(--on);padding:3.5rem 0}
+h1,h2,h3{font-weight:400;letter-spacing:0}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
+h1{line-height:1.05}
+.btn{font-weight:400;border-radius:45% 55% 50% 50%/60% 50% 50% 40%;padding:.9rem 1.8rem;overflow-wrap:anywhere}
+.ridges{height:180px}
+.ridges svg{display:block;width:100%;height:100%}
+.services article{border:0;background:var(--card);color:var(--ink);padding:1.8rem;border-radius:38px 16px 44px 20px/22px 42px 18px 40px}
+.services article:nth-child(2){border-radius:18px 46px 22px 40px/40px 20px 44px 18px}
+ol li{border-radius:28px 12px 32px 16px/14px 30px 12px 28px}
+ol li::before{color:var(--ink)}
+.center{text-align:center}.center h1,.center .lead,.center h2{margin-left:auto;margin-right:auto}
+nav{text-align:left;align-items:center}nav div{flex-wrap:wrap}
+.gal{display:flex;align-items:center;gap:.5rem;max-width:760px;padding-bottom:3rem}
+.gal button{flex:none;width:2.6rem;height:2.6rem;border:0;border-radius:50%;background:var(--near);color:var(--on);font:1.8rem/1 Georgia,serif;cursor:pointer}
+.gal button:focus-visible{outline:3px solid var(--blaze);outline-offset:3px}
+.strip{flex:1;min-width:0;display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip div{flex:0 0 calc(100% / 3);scroll-snap-align:start;aspect-ratio:3/4;display:grid;place-items:center;background:var(--far);color:#1d160e;font-size:1rem;border-radius:0}
+#services .wrap{width:100%;padding:0 .75rem}
+#services h2{text-align:center}
+#services .services{grid-template-columns:1fr;gap:1rem}
+#services h3::before{content:"";display:inline-block;width:.95em;height:.88em;margin-right:.45em;background:currentColor;--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'%3E%3Cellipse cx='12' cy='43' rx='11' ry='15'/%3E%3Cellipse cx='35' cy='18' rx='12' ry='17'/%3E%3Cellipse cx='65' cy='18' rx='12' ry='17'/%3E%3Cellipse cx='88' cy='43' rx='11' ry='15'/%3E%3Cpath d='M50 42C68 42 82 66 78 80C74 96 60 86 50 86S26 96 22 80C18 66 32 42 50 42Z'/%3E%3C/svg%3E") center/contain no-repeat;-webkit-mask:var(--paw);mask:var(--paw)}
+button.btn{border:0;font:400 1.1rem "Young Serif",Georgia,serif;cursor:pointer}
+dialog{width:min(480px,100% - 1.5rem);max-height:90%;border:0;border-radius:20px;padding:1.5rem;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,12,5,.6)}
+dialog h2{margin:0 0 1rem}
+dialog label{display:block;margin:.5rem 0}
+dialog input:not([type=checkbox]){display:block;width:100%;font:inherit;padding:.5rem .7rem;border:1px solid var(--far);border-radius:8px;background:var(--card);color:var(--ink)}
+dialog fieldset{border:1px solid var(--far);border-radius:12px;margin:1rem 0}
+#days{margin:0 0 .5rem 1.6rem}
+.close{font:inherit;background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer}
+#err{color:var(--ink);font-weight:700}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--card);padding:1rem;border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0}
+.grid > *{width:100%;aspect-ratio:3/4;object-fit:cover;display:grid;place-items:center;background:var(--far);color:#1d160e;border-radius:0}
+.btn.small{font-size:.9rem;padding:.45rem 1.1rem}
+</style>
+</head>
+<body>
+<header class="wrap center">
+<nav style="justify-content:center"><div><a href="#about-us">About</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#contact">Contact</a></div></nav>
+<h1 aria-label="Good Dawg Squad">Good <span style="white-space:nowrap">D<svg aria-hidden="true" viewBox="0 0 100 92" fill="currentColor" style="width:.6em;height:.55em;margin:0 .02em;vertical-align:baseline"><ellipse cx="12" cy="43" rx="11" ry="15" transform="rotate(-22 12 43)"/><ellipse cx="35" cy="18" rx="12" ry="17" transform="rotate(-8 35 18)"/><ellipse cx="65" cy="18" rx="12" ry="17" transform="rotate(8 65 18)"/><ellipse cx="88" cy="43" rx="11" ry="15" transform="rotate(22 88 43)"/><path d="M50 42C68 42 82 66 78 80C74 96 60 86 50 86S26 96 22 80C18 66 32 42 50 42Z"/></svg>wg</span> Squad</h1>
+<button type="button" class="btn join">Join the pack</button>
+<div style="aspect-ratio:16/9;display:grid;place-items:center;margin-top:2rem;background:var(--far);color:#1d160e;border-radius:44px 20px 48px 24px/28px 46px 22px 40px">Main photo</div>
+</header>
+<div class="ridges" aria-hidden="true"><svg viewBox="0 0 1000 180" preserveAspectRatio="none"><path fill="var(--far)" d="M0 110C150 20 300 30 450 90S750 20 1000 70V180H0Z"/><path fill="var(--near)" d="M0 140C200 80 350 170 560 125S850 90 1000 130V180H0Z"/></svg></div>
+<main>
+<section class="plain center" id="about"><div class="wrap">
+<h2>Pack hikes, one to one training, and weekend adventures</h2>
+<p class="lead">We help dogs settle, connect and feel at ease, through time outdoors and calm, clear guidance.</p>
+</div></section>
+<div class="gal wrap" id="gallery"><button type="button" data-d="-1" aria-label="Previous photos">‹</button><section class="strip" aria-label="Gallery" tabindex="0"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div><div>Photo 4</div><div>Photo 5</div><div>Photo 6</div></section><button type="button" data-d="1" aria-label="Next photos">›</button></div>
+<p class="center" style="margin:-1.5rem 0 3rem"><a class="btn" href="#photos">All photos</a></p>
+<section class="band" id="services"><div class="wrap">
+<h2>Services</h2>
+<div class="services">
+<article><h3>Pack hikes</h3><p>Small group outings on the trail. Your dog gets exercise, sniffing time and good company, then comes home ready for a nap.</p><p style="font-size:.92em"><strong>$50 a day</strong></p><p><a class="btn small" href="#learn-pack-hikes">Learn more<span hidden> about Pack hikes</span></a></p></article>
+<article><h3>Training</h3><p>Recall, leash manners and calm behavior around people and dogs, practiced where it counts.</p><p style="font-size:.92em"><strong>Pricing: variable</strong></p><p><a class="btn small" href="#learn-training">Learn more<span hidden> about Training</span></a></p></article>
+<article><h3>Weekend adventures</h3><p>Longer trips to new terrain for dogs who are ready for a full day of exploring with the group.</p><p style="font-size:.92em"><strong>Pricing: TBD</strong></p><p><a class="btn small" href="#learn-weekend-adventures">Learn more<span hidden> about Weekend adventures</span></a></p></article>
+<article><h3>Dog boarding</h3><p>A comfortable place for your dog to stay while you’re away, with care from people they know.</p><p style="font-size:.92em"><strong>$100 a night (includes pack hikes during your dog’s stay)</strong></p><p><small>*Dog boarding is only available to pre-existing pack members</small></p><p><a class="btn small" href="#learn-dog-boarding">Learn more<span hidden> about Dog boarding</span></a></p></article>
+</div></div></section>
+
+<section class="band" id="reviews"><div class="wrap">
+<h2>From our pack families</h2>
+<div class="services">
+<article><p>A review from one of her clients goes here.</p><strong>Client name</strong></article>
+<article><p>A second review goes here.</p><strong>Client name</strong></article>
+</div></div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2 id="about-us">About us</h2>
+<div style="display:flex;flex-wrap:wrap;gap:2rem;align-items:center;margin-bottom:2rem">
+<div style="flex:0 1 280px;aspect-ratio:4/5;display:grid;place-items:center;background:var(--far);color:#1d160e;border-radius:16px">Your photo</div>
+<p style="flex:1 1 280px;margin:0">Her bio goes here: who she is, how she got started with dogs and what she loves about taking the pack out.</p>
+</div>
+<p><button type="button" class="btn join">Join the pack</button></p>
+<p style="overflow-wrap:anywhere">Got a question? Send us an email at <a href="mailto:gooddawgsquad@gmail.com">gooddawgsquad@gmail.com</a></p>
+</div></footer>
+<script>
+const strip=document.querySelector('.strip');
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{
+const step=strip.firstElementChild.getBoundingClientRect().width+parseFloat(getComputedStyle(strip).columnGap);
+strip.scrollBy({left:step*b.dataset.d,behavior:'smooth'});
+}));
+</script>
+<section id="learn-pack-hikes" class="wrap view" hidden style="padding:2rem 0 4rem">
+<p><a href="#services">‹ Back to services</a></p>
+<h2>Pack hikes</h2><p>Small group outings on the trail. Your dog gets exercise, sniffing time and good company, then comes home ready for a nap.</p><p style="font-size:.92em"><strong>$50 a day</strong></p>
+<p>More about pack hikes goes here: what a typical visit looks like, what to bring and which dogs it suits.</p>
+<div class="grid"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div></div>
+<p><button type="button" class="btn join">Join the pack</button></p>
+</section>
+<section id="learn-training" class="wrap view" hidden style="padding:2rem 0 4rem">
+<p><a href="#services">‹ Back to services</a></p>
+<h2>Training</h2><p>Recall, leash manners and calm behavior around people and dogs, practiced where it counts.</p><p style="font-size:.92em"><strong>Pricing: variable</strong></p>
+<p>More about training goes here: what a typical visit looks like, what to bring and which dogs it suits.</p>
+<div class="grid"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div></div>
+<p><button type="button" class="btn join">Join the pack</button></p>
+</section>
+<section id="learn-weekend-adventures" class="wrap view" hidden style="padding:2rem 0 4rem">
+<p><a href="#services">‹ Back to services</a></p>
+<h2>Weekend adventures</h2><p>Longer trips to new terrain for dogs who are ready for a full day of exploring with the group.</p><p style="font-size:.92em"><strong>Pricing: TBD</strong></p>
+<p>More about weekend adventures goes here: what a typical visit looks like, what to bring and which dogs it suits.</p>
+<div class="grid"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div></div>
+<p><button type="button" class="btn join">Join the pack</button></p>
+</section>
+<section id="learn-dog-boarding" class="wrap view" hidden style="padding:2rem 0 4rem">
+<p><a href="#services">‹ Back to services</a></p>
+<h2>Dog boarding</h2><p>A comfortable place for your dog to stay while you’re away, with care from people they know.</p><p style="font-size:.92em"><strong>$100 a night (includes pack hikes during your dog’s stay)</strong></p><p><small>*Dog boarding is only available to pre-existing pack members</small></p>
+<p>More about dog boarding goes here: what a typical visit looks like, what to bring and which dogs it suits.</p>
+<div class="grid"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div></div>
+<p><button type="button" class="btn join">Join the pack</button></p>
+</section>
+<section id="photos" class="wrap view" hidden style="padding:2rem 0 4rem">
+<p><a href="#gallery">‹ Back to the site</a></p>
+<h2>All photos and videos</h2>
+<div class="grid"></div>
+</section>
+<script>
+const grid=document.querySelector('#photos .grid');
+document.querySelectorAll('.strip > *').forEach(x=>grid.append(x.cloneNode(true)));
+['Video 1','Video 2'].forEach(t=>{const v=document.createElement('div');v.textContent='▶ '+t;grid.append(v)});
+function route(){
+const id=location.hash.slice(1),view=[...document.querySelectorAll('.view')].find(v=>v.id===id);
+document.querySelectorAll('body > header, body > .ridges, body > main, body > footer').forEach(e=>e.hidden=!!view);
+document.querySelectorAll('.view').forEach(v=>v.hidden=v!==view);
+if(view)scrollTo(0,0);else if(id)document.getElementById(id)?.scrollIntoView();
+}
+addEventListener('hashchange',route);route();
+</script>
+<dialog id="join" aria-labelledby="jt">
+<form id="jf">
+<h2 id="jt">Join the pack</h2>
+<label>Dog’s name<input type="text" name="dog" required></label>
+<label>Dog’s breed<input type="text" name="breed" required></label>
+<fieldset><legend>Services you’re interested in</legend>
+<label><input type="checkbox" name="svc" value="Pack hikes" id="hikes"> Pack hikes</label>
+<fieldset id="days" hidden><legend>Which days?</legend><label><input type="checkbox" name="day" value="Monday"> Monday</label><label><input type="checkbox" name="day" value="Tuesday"> Tuesday</label><label><input type="checkbox" name="day" value="Wednesday"> Wednesday</label><label><input type="checkbox" name="day" value="Thursday"> Thursday</label><label><input type="checkbox" name="day" value="Friday"> Friday</label></fieldset>
+<label><input type="checkbox" name="svc" value="Weekend adventures"> Weekend adventures</label>
+<label><input type="checkbox" name="svc" value="One to one training"> One to one training</label>
+<p><small>*Dog boarding is only available to pre-existing pack members</small></p>
+</fieldset>
+<label>Your name<input type="text" name="client" autocomplete="name" required></label>
+<label>Your phone<input type="tel" name="phone" required></label>
+<label>Your email<input type="email" name="email" required></label>
+<p id="err" role="alert"></p>
+<button class="btn">Send my request</button> <button type="button" class="close">Close</button>
+<div id="done" hidden><p>One more step: open the email below and press send.</p>
+<pre id="out"></pre>
+<a class="btn" id="send" target="_blank" rel="noopener">Open email to send</a>
+<p>No email app? Copy the text above and send it to gooddawgsquad@gmail.com.</p></div>
+</form>
+</dialog>
+<script>
+const dlg=document.getElementById('join'),f=document.getElementById('jf'),$=i=>document.getElementById(i);
+document.querySelectorAll('.join').forEach(b=>b.onclick=()=>dlg.showModal());
+f.querySelector('.close').onclick=()=>dlg.close();
+f.addEventListener('input',()=>{$('days').hidden=!$('hikes').checked;$('done').hidden=true;$('err').textContent='';});
+f.onsubmit=async e=>{
+e.preventDefault();
+const d=new FormData(f),svc=d.getAll('svc'),day=$('hikes').checked?d.getAll('day'):[];
+if(!svc.length){$('err').textContent='Choose at least one service.';return}
+if($('hikes').checked&&!day.length){$('err').textContent='Choose at least one hike day.';return}
+const text=['New Join the Pack request','','Client name: '+d.get('client'),'Dog’s name: '+d.get('dog'),'Breed: '+d.get('breed'),'','Services: '+svc.join(', '),...(day.length?['Hike days: '+day.join(', ')]:[]),'','Phone: '+d.get('phone'),'Email: '+d.get('email')].join('\n');
+$('out').textContent=text;
+$('send').href='mailto:gooddawgsquad@gmail.com?subject='+encodeURIComponent('Join the pack: '+d.get('dog'))+'&body='+encodeURIComponent(text.replace(/\n/g,'\r\n'));
+const btn=f.querySelector('button.btn');
+btn.disabled=true;$('done').hidden=true;$('err').textContent='Sending…';
+try{
+const body={_subject:'Join the pack: '+d.get('dog'),_template:'table','Client name':d.get('client'),'Dog’s name':d.get('dog'),Breed:d.get('breed'),Services:svc.join(', '),'Hike days':day.join(', ')||'None',Phone:d.get('phone'),email:d.get('email')};
+const r=await fetch('https://formsubmit.co/ajax/gooddawgsquad@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
+const j=await r.json();
+if(!r.ok||String(j.success)!=='true')throw new Error();
+f.reset();$('days').hidden=true;$('err').textContent='Thank you! Your request was sent.';
+}catch{
+$('err').textContent='We couldn’t send it automatically.';
+$('done').hidden=false;$('done').scrollIntoView({block:'nearest'});
+}
+btn.disabled=false;
+};
+</script>
+</body>
+</html>
